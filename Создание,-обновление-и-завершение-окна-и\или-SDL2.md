@@ -20,7 +20,7 @@
 `InitAll(mode:word;Name_:pChar)` - аналогична `InitAllX`, существует для обратной совместимости.
 
 Аргументы:
-* `Mode` один из режимов указанных здесь.
+* `Mode` один из режимов указанных [здесь](https://github.com/NFSMONSTR/VesaSDL/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-InitAll).
 * `Name_` - Указатель на null-terminated строку. Допускается просто вписать имя окна в кавычках ""
 
 ***
