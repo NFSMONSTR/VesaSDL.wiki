@@ -1,0 +1,1 @@
+![Палитра модуля Vesa](http://i.imgur.com/zBtKM3D.png)
